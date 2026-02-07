@@ -1,0 +1,119 @@
+# S&P 100 Companies - Blue Chip Stocks
+# Этот файл содержит список тикеров, поддерживаемых сервером
+
+# Technology
+AAPL    # Apple Inc.
+MSFT    # Microsoft Corporation
+GOOGL   # Alphabet Inc. (Google)
+AMZN    # Amazon.com Inc.
+NVDA    # NVIDIA Corporation
+META    # Meta Platforms Inc. (Facebook)
+TSLA    # Tesla Inc.
+ADBE    # Adobe Inc.
+CRM     # Salesforce Inc.
+INTC    # Intel Corporation
+CSCO    # Cisco Systems Inc.
+ORCL    # Oracle Corporation
+ACN     # Accenture plc
+AVGO    # Broadcom Inc.
+QCOM    # Qualcomm Incorporated
+
+# Financial Services
+JPM     # JPMorgan Chase & Co.
+V       # Visa Inc.
+AXP     # American Express Company
+GS      # The Goldman Sachs Group Inc.
+MS      # Morgan Stanley
+C       # Citigroup Inc.
+BLK     # BlackRock Inc.
+PYPL    # PayPal Holdings Inc.
+COF     # Capital One Financial Corporation
+SCHW    # The Charles Schwab Corporation
+PNC     # The PNC Financial Services Group Inc.
+
+# Healthcare
+JNJ     # Johnson & Johnson
+UNH     # UnitedHealth Group Incorporated
+PFE     # Pfizer Inc.
+ABT     # Abbott Laboratories
+TMO     # Thermo Fisher Scientific Inc.
+ABBV    # AbbVie Inc.
+LLY     # Eli Lilly and Company
+BMY     # Bristol-Myers Squibb Company
+MDT     # Medtronic plc
+SYK     # Stryker Corporation
+GILD    # Gilead Sciences Inc.
+BDX     # Becton, Dickinson and Company
+ISRG    # Intuitive Surgical Inc.
+ZTS     # Zoetis Inc.
+HUM     # Humana Inc.
+BSX     # Boston Scientific Corporation
+
+# Consumer Goods & Retail
+PG      # The Procter & Gamble Company
+HD      # The Home Depot Inc.
+DIS     # The Walt Disney Company
+NKE     # Nike Inc.
+LOW     # Lowe's Companies Inc.
+SBUX    # Starbucks Corporation
+TGT     # Target Corporation
+COST    # Costco Wholesale Corporation
+T       # AT&T Inc.
+WMT     # Walmart Inc.
+
+# Industrials
+UNP     # Union Pacific Corporation
+CAT     # Caterpillar Inc.
+HON     # Honeywell International Inc.
+GE      # General Electric Company
+MMM     # 3M Company
+LMT     # Lockheed Martin Corporation
+NOC     # Northrop Grumman Corporation
+RTX     # Raytheon Technologies Corporation
+DE      # Deere & Company
+UPS     # United Parcel Service Inc.
+FDX     # FedEx Corporation
+
+# Other Sectors
+PEP     # PepsiCo Inc.
+LIN     # Linde plc
+AMGN    # Amgen Inc.
+SPGI    # S&P Global Inc.
+INTU    # Intuit Inc.
+TXN     # Texas Instruments Incorporated
+DHR     # Danaher Corporation
+ADI     # Analog Devices Inc.
+BKNG    # Booking Holdings Inc.
+FISV    # Fiserv Inc.
+PLD     # Prologis Inc.
+CI      # Cigna Corporation
+AMT     # American Tower Corporation
+ICE     # Intercontinental Exchange Inc.
+CMCSA   # Comcast Corporation
+MDLZ    # Mondelez International Inc.
+TJX     # The TJX Companies Inc.
+USB     # U.S. Bancorp
+CL      # Colgate-Palmolive Company
+EMR     # Emerson Electric Co.
+APD     # Air Products and Chemicals Inc.
+WM      # Waste Management Inc.
+ECL     # Ecolab Inc.
+ITW     # Illinois Tool Works Inc.
+VRTX    # Vertex Pharmaceuticals Incorporated
+D       # Dominion Energy Inc.
+NSC     # Norfolk Southern Corporation
+PGR     # The Progressive Corporation
+ETN     # Eaton Corporation plc
+FIS     # Fidelity National Information Services Inc.
+PSA     # Public Storage
+KLAC    # KLA Corporation
+MCD     # McDonald's Corporation
+ADP     # Automatic Data Processing Inc.
+APTV    # Aptiv PLC
+AEP     # American Electric Power Company Inc.
+MCO     # Moody's Corporation
+SHW     # The Sherwin-Williams Company
+DD      # DuPont de Nemours Inc.
+ROP     # Roper Technologies Inc.
+SLB     # Schlumberger Limited
+EW      # Edwards Lifesciences Corporation
